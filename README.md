@@ -10,6 +10,12 @@ DY-Lab
 
     Lab3 -- 
         Continued sorting algorithm with selection sort
+    
+    Lab4 --
+        Did some basic problems
+    
+    Lab5 --
+        
 
     # AI-Lab    
 
