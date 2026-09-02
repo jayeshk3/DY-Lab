@@ -196,7 +196,8 @@ void countMembers()
 int main() {
     int choice;
 
-    do {
+    do 
+    {
         printf("\n\n===== CLUB MEMBER MANAGEMENT =====\n");
         printf("1. Add Member\n");
         printf("2. Display Members\n");
@@ -209,40 +210,32 @@ int main() {
         printf("Enter your choice: ");
         scanf("%d", &choice);
 
-        switch (choice) {
+        switch (choice) 
+        {
             case 1:
                 addMember();
                 break;
-
             case 2:
                 displayMembers();
                 break;
-
             case 3:
                 searchMember();
                 break;
-
             case 4:
                 updateMember();
                 break;
-
             case 5:
                 deleteMember();
                 break;
-
             case 6:
                 countMembers();
                 break;
-
             case 7:
                 printf("\nExiting program...\n");
                 break;
-
             default:
                 printf("\nInvalid choice!\n");
         }
-
     } while (choice != 7);
-
     return 0;
 }
