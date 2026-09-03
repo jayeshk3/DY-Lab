@@ -15,6 +15,13 @@ DY-Lab
         Did some basic problems
     
     Lab5 --
+        Wrote a code about hashing
+    
+    Lab6 --
+        Made multiple funtions for a Singly Linked List
+    
+    Lab7 --
+        
         
 
     # AI-Lab    
